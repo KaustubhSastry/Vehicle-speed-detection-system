@@ -143,3 +143,6 @@ Bring out a new interface for the user
 ```bash
 git clone https://github.com/KaustubhSastry/Vehicle-speed-detection-system.git
 cd Vehicle-speed-detection-system
+pip install -r requirements.txt
+python speed_check.py
+
